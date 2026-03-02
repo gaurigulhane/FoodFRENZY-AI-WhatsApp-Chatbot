@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+test_*.py
+resource_*.txt
+final_list.txt
+test_output.txt
+list_*.py
+find_lite.py

@@ -1,0 +1,45 @@
+{
+  "restaurant_name": "FoodFRENZY",
+  "menu": [
+    {
+      "id": 1,
+      "name": "Classic Burger",
+      "price": 12.99,
+      "category": "Main Course",
+      "description": "Juicy beef patty with lettuce, tomato, and our secret sauce."
+    },
+    {
+      "id": 2,
+      "name": "Margherita Pizza",
+      "price": 14.50,
+      "category": "Main Course",
+      "description": "Fresh mozzarella, basil, and tomato sauce on a thin crust."
+    },
+    {
+      "id": 3,
+      "name": "Caesar Salad",
+      "price": 9.99,
+      "category": "Appetizer",
+      "description": "Crisp romaine lettuce, croutons, and parmesan with Caesar dressing."
+    },
+    {
+      "id": 4,
+      "name": "Chocolate Lava Cake",
+      "price": 7.50,
+      "category": "Dessert",
+      "description": "Warm chocolate cake with a molten center, served with vanilla ice cream."
+    },
+    {
+      "id": 5,
+      "name": "Iced Berry Lemonade",
+      "price": 4.25,
+      "category": "Beverage",
+      "description": "Refreshing lemonade with a blend of seasonal berries."
+    }
+  ],
+  "opening_hours": {
+    "Monday-Friday": "10:00 AM - 10:00 PM",
+    "Saturday-Sunday": "11:00 AM - 11:00 PM"
+  },
+  "contact": "+1 (555) 123-4567"
+}
